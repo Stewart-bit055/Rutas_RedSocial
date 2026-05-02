@@ -1,0 +1,42 @@
+.app {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f4f7fb;
+  min-height: 100vh;
+}
+main {
+  padding: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+section {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+}
+
+h1 {
+  margin-bottom: 0.75rem;
+}
+
+p {
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+button {
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.85rem 1.25rem;
+  background: #3f5efb;
+  color: white;
+  font-weight: 600;
+}
+
+.card {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid #dbe2ef;
+  border-radius: 0.75rem;
+  background: #f8fbff;
+}
